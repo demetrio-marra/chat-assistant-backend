@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+*/obj
+*/bin
+/.vs
+*.user
+*/appsettings.Development.json
+/ChatAssistantBackend.API/Properties/launchSettings.json

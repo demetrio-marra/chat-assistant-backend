@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.36105.23
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatAssistantBackend.API", "ChatAssistantBackend.API\ChatAssistantBackend.API.csproj", "{C347C5E2-C057-4E59-8E3A-FF392B9ADCFD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatAssistantBackend", "ChatAssistantBackend\ChatAssistantBackend.csproj", "{3CBD8069-23BC-496C-9516-593BA8DE65A6}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Utils", "Utils", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		memgpt-agent-form.html = memgpt-agent-form.html
+		README.txt = README.txt
+	EndProjectSection
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatAssistantBackend.Application", "ChatAssistantBackend.Application\ChatAssistantBackend.Application.csproj", "{3529664E-67CE-4811-822C-90C4BBEBBFB1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ChatAssistantBackend.Infrastructure", "ChatAssistantBackend.Infrastructure\ChatAssistantBackend.Infrastructure.csproj", "{180915E3-44B9-44DD-AC03-02138FA94C2E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C347C5E2-C057-4E59-8E3A-FF392B9ADCFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C347C5E2-C057-4E59-8E3A-FF392B9ADCFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C347C5E2-C057-4E59-8E3A-FF392B9ADCFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C347C5E2-C057-4E59-8E3A-FF392B9ADCFD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3CBD8069-23BC-496C-9516-593BA8DE65A6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3CBD8069-23BC-496C-9516-593BA8DE65A6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3CBD8069-23BC-496C-9516-593BA8DE65A6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3CBD8069-23BC-496C-9516-593BA8DE65A6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3529664E-67CE-4811-822C-90C4BBEBBFB1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3529664E-67CE-4811-822C-90C4BBEBBFB1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3529664E-67CE-4811-822C-90C4BBEBBFB1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3529664E-67CE-4811-822C-90C4BBEBBFB1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{180915E3-44B9-44DD-AC03-02138FA94C2E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{180915E3-44B9-44DD-AC03-02138FA94C2E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{180915E3-44B9-44DD-AC03-02138FA94C2E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{180915E3-44B9-44DD-AC03-02138FA94C2E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {1F8F018F-49CF-4F36-869F-79EF018589AF}
+	EndGlobalSection
+EndGlobal
